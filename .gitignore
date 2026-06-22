@@ -1,0 +1,28 @@
+# Ignore Java build artifacts
+*.jar
+*.war
+*.ear
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.iml
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*~
+
+# Ignore node modules if any frontend tooling is added
+node_modules/
+
+# Ignore generated archives
+*.zip
+*.tar.gz
+*.tgz

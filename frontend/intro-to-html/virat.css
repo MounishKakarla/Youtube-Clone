@@ -1,0 +1,43 @@
+            .p{
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .title{
+               
+                font-size: 18px;
+                font-weight: bold;
+                line-height: 26px;
+                width:300px;
+                
+            }
+            .h1{
+                font-family:italic;
+                font-size: 40px;
+                font-weight: bold;
+                font-style: italic;
+                color:rgb(227,65,64);
+            }
+            .titles{
+                
+                font-size: 24px;
+                color:rgb(96,96,96);
+            }
+            .desc{
+                margin-top: 100px;
+                margin-bottom: 50px;
+                font-size: 24px;
+                text-align: center;
+                padding-top: 18px;
+                padding-bottom:18px ;
+                color:rgb(240, 235, 235);
+                background-color: rgb(227,65,64);
+               
+            }
+            .span{
+               
+                cursor: pointer;
+            }
+            .span:hover{
+                text-decoration: underline;
+            }
+
+    
